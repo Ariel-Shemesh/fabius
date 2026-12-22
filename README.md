@@ -53,7 +53,7 @@ The commands below are the packaged setup routes documented in [QUICKSTART.md](Q
 ### Claude Code
 
 ```text
-/plugin marketplace add shear559/fabius
+/plugin marketplace add Ariel-Shemesh/fabius
 /plugin install fabius@fabius
 /reload-plugins
 ```
@@ -63,7 +63,7 @@ Start a request with `/fabius` to invoke the router.
 ### Codex
 
 ```sh
-codex plugin marketplace add shear559/fabius
+codex plugin marketplace add Ariel-Shemesh/fabius
 codex plugin add fabius@fabius
 codex plugin list --marketplace fabius
 ```
@@ -73,7 +73,7 @@ Restart the application or session as directed by the host.
 ### Grok Build
 
 ```sh
-grok plugin install shear559/fabius --trust
+grok plugin install Ariel-Shemesh/fabius --trust
 grok plugin enable fabius
 ```
 

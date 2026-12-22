@@ -1,8 +1,8 @@
 # Get help
 
-- **A question about installing or using Fabius.** Ask in [Discussions](https://github.com/shear559/fabius/discussions).
-- **Something broke.** Open a [Bug report](https://github.com/shear559/fabius/issues/new/choose).
-- **A figure, count or claim in the docs is wrong.** Open a [Documentation correction](https://github.com/shear559/fabius/issues/new/choose) with where it appears and what you ran or read that contradicts it.
+- **A question about installing or using Fabius.** Ask in [Discussions](https://github.com/Ariel-Shemesh/fabius/discussions).
+- **Something broke.** Open a [Bug report](https://github.com/Ariel-Shemesh/fabius/issues/new/choose).
+- **A figure, count or claim in the docs is wrong.** Open a [Documentation correction](https://github.com/Ariel-Shemesh/fabius/issues/new/choose) with where it appears and what you ran or read that contradicts it.
 - **A security problem or an exposed secret.** Report it privately through [SECURITY.md](SECURITY.md), never in a public issue.
 
 ## What to include

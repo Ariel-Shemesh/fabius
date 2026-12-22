@@ -6,6 +6,8 @@ Fabius is a model-agnostic working method for instruction-following LLMs across 
 
 ## 1 · Install
 
+The current repository is [Ariel-Shemesh/fabius](https://github.com/Ariel-Shemesh/fabius). If you installed Fabius before the account rename, check the source saved in your plugin manager before updating. The marketplace and plugin names are still `fabius`.
+
 **Your LLM through another app or API**
 
 Use the app's supported standing-instruction or system-prompt mechanism. The portable core is [AGENTS.md](AGENTS.md); the full method also needs the router, lean core and selected specialist contracts and references. [The setup guide](README.md#install-in-your-agent-app) explains that route and its separate licence-permission requirement. Do not assume that providing the core alone loads all fifteen skills. The following plugin managers provide packaged installation paths.
@@ -13,7 +15,7 @@ Use the app's supported standing-instruction or system-prompt mechanism. The por
 **Claude Code** (type these inside Claude Code)
 
 ```text
-/plugin marketplace add shear559/fabius
+/plugin marketplace add Ariel-Shemesh/fabius
 /plugin install fabius@fabius
 /reload-plugins
 ```
@@ -21,7 +23,7 @@ Use the app's supported standing-instruction or system-prompt mechanism. The por
 **Codex** (in a terminal, then restart Codex)
 
 ```text
-codex plugin marketplace add shear559/fabius
+codex plugin marketplace add Ariel-Shemesh/fabius
 codex plugin add fabius@fabius
 codex plugin list --marketplace fabius
 ```
@@ -29,7 +31,7 @@ codex plugin list --marketplace fabius
 **Grok Build** (in a terminal)
 
 ```text
-grok plugin install shear559/fabius --trust
+grok plugin install Ariel-Shemesh/fabius --trust
 grok plugin enable fabius
 ```
 

@@ -3,7 +3,7 @@ title: "Fabius: one set of rules above every model"
 message: "If you cite this work, please cite the whitepaper in paper/fabius-as-a-system.pdf."
 type: software
 authors:
-  - name: shear559
+  - name: Ariel-Shemesh
 abstract: >-
   A fifteen-skill agent architecture with a router that selects relevant
   specialists, machinery and model tier over an always-on lean core.
@@ -19,9 +19,9 @@ abstract: >-
   artifacts are stated explicitly. Current maintenance checks establish
   the tested behavior and release integrity, not a new benchmark gain.
 version: 3.6.0
-repository-code: "https://github.com/shear559/fabius"
+repository-code: "https://github.com/Ariel-Shemesh/fabius"
 url: "https://fabius-landing.vercel.app"
-license-url: "https://github.com/shear559/fabius/blob/main/LICENSE"
+license-url: "https://github.com/Ariel-Shemesh/fabius/blob/main/LICENSE"
 keywords:
   - ai-agents
   - agent-architecture
