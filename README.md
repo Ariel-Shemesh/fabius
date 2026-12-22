@@ -6,7 +6,7 @@
 
 **Scout wide. Strike narrow.**
 
-Fabius is a model-agnostic working method for AI agents, created by **Ariel Shemesh**. It coordinates fifteen skills so that research, engineering, design, memory and verification have clear responsibilities within the same task.
+Fabius is a model-agnostic working method for AI agents, created by **[Ariel Shemesh](https://github.com/Ariel-Shemesh)**. It coordinates fifteen skills so that research, engineering, design, memory and verification have clear responsibilities within the same task.
 
 Your agent application loads the instructions, supplies the tools and enforces permissions. Fabius provides the working contracts; it does not replace the host or guarantee identical behavior across models.
 
@@ -48,7 +48,9 @@ Contracts and their references live in [skills/](skills/). Automatic discovery a
 
 ## Install in your agent app
 
-The commands below are the packaged setup routes documented in [QUICKSTART.md](QUICKSTART.md). See [COMPATIBILITY.md](COMPATIBILITY.md) for the scope of recorded host checks.
+If you came from an older release, use the current repository name `Ariel-Shemesh/fabius` in your plugin manager. The marketplace and plugin names are still `fabius`.
+
+See [Quickstart](QUICKSTART.md) for setup and [Compatibility](COMPATIBILITY.md) for the host checks.
 
 ### Claude Code
 
