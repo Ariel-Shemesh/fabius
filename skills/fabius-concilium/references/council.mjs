@@ -150,7 +150,7 @@ async function openrouterChat(model, messages, request = {}) {
     headers: {
       Authorization: `Bearer ${key}`,
       "Content-Type": "application/json",
-      "HTTP-Referer": "https://github.com/shear559/fabius",
+      "HTTP-Referer": "https://github.com/Ariel-Shemesh/fabius",
       "X-Title": "fabius-concilium",
     },
     body: JSON.stringify({ ...request, model, messages }),
