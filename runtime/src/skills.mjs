@@ -8,6 +8,7 @@
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
+import { DOMAIN_STRONG } from './route.mjs';
 import { SKILLS_DIR, REPO_ROOT } from './config.mjs';
 
 let cache = null;
@@ -125,6 +126,8 @@ export function contractsFor(routeResult, { budget = DEFAULT_CONTRACT_BUDGET, di
   const wanted = [];
   const push = (n) => { if (n && !wanted.includes(n)) wanted.push(n); };
   push('fabius-parcus');
+  // Keep a crowded prompt from displacing the selected safety and money contracts.
+  for (const name of DOMAIN_STRONG) if (routeResult.domains?.includes(name)) push(name);
   for (const d of routeResult.domains || []) push(d);
   for (const l of routeResult.layers || []) push(l);
 
@@ -136,7 +139,7 @@ export function contractsFor(routeResult, { budget = DEFAULT_CONTRACT_BUDGET, di
     const s = skills.get(n);
     if (!s) { excluded.push(n); continue; }
     const block = `<<<CONTRACT ${s.name}>>>\n${s.body.trim()}\n<<<END CONTRACT ${s.name}>>>`;
-    const blockBytes = Buffer.byteLength(block);
+    const blockBytes = Buffer.byteLength(block) + (parts.length ? 2 : 0);
     // Parcus is the invariant core and therefore always wins the first slot. At 48KB the
     // largest observed core + domain + process trio fits with headroom; if an unusually
     // broad route asks for more, keep considering later smaller contracts and account for

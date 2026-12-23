@@ -1,10 +1,10 @@
 {
   "schema": "fabius-paper-artifact/v1",
-  "version": "3.6.0",
+  "version": "3.7.0",
   "file": "paper/fabius-as-a-system.pdf",
-  "sha256": "d09a0c791d59e842c97e5ff5e68a522a58d78e65a6d82e1a87f9f8540e4db4f9",
+  "sha256": "84995c24a9a1e2109a20915157a136ac3717cb02bc8e2ac3650cbb5232284f23",
   "pages": 49,
-  "source_sha256": "d0e2e70a0ef3f78d3e371e633f226c5146b0c1f73f2fecd99a509c55bd71ea1c",
+  "source_sha256": "5bed44238aaa9208c90f9864a9ce278a3702a49b7393e0b13e60ed614edc38c1",
   "sources": [
     {
       "file": "assets/architecture.svg",
@@ -68,7 +68,7 @@
     },
     {
       "file": "paper/template.html",
-      "sha256": "832ffcc34a7e52536a87b8bb33913f676df45900fcafa5f5df096a1aaa8a22ba"
+      "sha256": "2a2d62e79411c3c6405b1a8820c4d8a42ec8f4156357eb8ee2aba51d62f3b11e"
     }
   ],
   "external_sources": [
@@ -79,8 +79,8 @@
     }
   ],
   "rendered_markers": [
-    "Whitepaper · v3.6.0",
-    "Version 3.6.0",
-    "Fabius v3.6.0"
+    "Whitepaper · v3.7.0",
+    "Version 3.7.0",
+    "Fabius v3.7.0"
   ]
 }

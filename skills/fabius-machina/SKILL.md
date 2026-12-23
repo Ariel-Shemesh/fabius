@@ -16,6 +16,8 @@ metadata:
 
 *Machina* — the contrivance, the working mechanism. An automation is a machine made of other people's APIs: it runs unattended, it moves real data, and a silent miswire double-sends or drops items with no error. So the discipline is the same as everywhere in fabius — **scout the live system, strike the smallest correct wiring, prove it before you trust it.**
 
+For a self-hosted service selected from a directory, read [self-hosting](references/self-hosting.md). Verify the maintained upstream, required state and recovery path first. Test a restore in isolation with outgoing delivery disabled. Record what survives restart and how to revert before proposing cutover.
+
 ## 1. Machina vs cohors — pick the right kind of orchestration
 
 - **machina** — *deterministic* glue. Fixed steps across SaaS/APIs: a webhook fires → transform → call an API → branch → write. The behavior of each node is known in advance. Reliability and idempotency are the whole game.

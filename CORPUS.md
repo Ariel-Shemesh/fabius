@@ -31,6 +31,16 @@ One index over the Fabius procedures and helpers owned by the fifteen public ski
 
 **Architecture and maintenance.** Disciplina owns [architecture decisions](skills/fabius-disciplina/references/architecture-decisions.md) and [transactional updates](skills/fabius-disciplina/references/transactional-updates.md). The router owns [skill maintenance](skills/fabius/references/skill-maintenance.md), the [frontmatter field matrix](skills/fabius/references/skill-frontmatter.md) and the [research ledger](skills/fabius/references/agent-research.md); Cohors owns the [role catalogue](skills/fabius-cohors/references/catalogue/README.md); Archivum owns [memory migration](skills/fabius-archivum/references/memory-migration.md). Read only the relevant procedure. Their inspected upstream revisions and licenses are recorded in the source registry; no NanoClaw runtime or channel adapter is bundled.
 
+## Focused guides by task
+
+- [Desktop control](skills/fabius-cohors/references/desktop-control.md)
+- [Founder validation](skills/fabius-mercatus/references/founder-validation.md)
+- [Interactive media](skills/fabius-decor/references/interactive-media.md)
+- [Proof scope](skills/fabius-disciplina/references/proof-scope.md)
+- [Review evidence](skills/fabius-praesidium/references/review-evidence.md)
+- [Self hosting](skills/fabius-machina/references/self-hosting.md)
+- [Skill evaluation](skills/fabius/references/skill-evaluation.md)
+
 ## Retrieval contract — how the brain reaches the corpus
 
 1. **Classify** the task (routing-policy R1) → the owning skill → its library above.

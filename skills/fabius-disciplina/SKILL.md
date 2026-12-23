@@ -16,6 +16,8 @@ metadata:
 
 Disciplina owns engineering work from understanding the current system through verifying the requested result. Architecture assessment, implementation and debugging use different entry points into the same evidence loop. A review request produces findings; an implementation request authorizes the necessary reversible edits.
 
+For authorized interoperability with a shipped artifact, start with [the inspection boundary](references/reverse-engineering.md) and a known input/output pair. Keep inspection separate from execution. For a formal correctness claim or Rattle experiment read [proof scope](references/proof-scope.md). Name one property the evidence leaves open.
+
 ## Establish the decision
 
 Read the relevant code, callers, recent changes and accepted project decisions. Identify the current behavior, the requested difference and the smallest observation that distinguishes the two. Preserve working strengths and the project's vocabulary.

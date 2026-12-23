@@ -16,6 +16,8 @@ metadata:
 
 *Archivum* — the record office, where what's settled is kept. This layer makes knowledge compound: write it down, link it, retrieve it, keep it true.
 
+**When sources disagree**, check the canonical URL after redirects, remote revision, local changes, release tag and installed copy separately. Record each as observed, unknown or unpublished with its date. Preserve past facts under their original dates. Before writing, recheck the page for concurrent edits and merge only the owned section. Read it back and append one log entry.
+
 ## Three layers
 
 - **Raw sources** — the immutable source-of-truth documents. Read them, never edit them.

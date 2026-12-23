@@ -16,6 +16,8 @@ metadata:
 
 *Catena* — the chain. One concern with two faces: write code that runs **on** a chain, and use a chain to **prove** something existed and was signed. Both rest on the same discipline — assume the adversary controls every input, and trust math over operators.
 
+**On a release handoff**, bind the source revision, signed tag target and downloaded release asset digest separately. Verify the signer against an independently trusted identity. A matching local manifest proves only those local bytes. Report any pending timestamp independently. Never replace a published tag to repair missing evidence.
+
 ## 1. The two jobs, and the line between them
 
 - **Build on-chain.** Contracts, programs, wallet and transaction flows, on-chain reads. The risk is money and irreversibility, so the bar is higher than ordinary code.

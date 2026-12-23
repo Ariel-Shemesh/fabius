@@ -16,6 +16,8 @@ metadata:
 
 *Mercatus* — the marketplace, the act of trade. Marketing is not decoration on a product; it is the product's value, made legible to the one person who needs it. Same Fabian stance: **scout the whole market, strike the single message that lands.** Lean applies here too — `fabius-parcus` owns prose-trim; this layer owns the moves that turn attention into action.
 
+Before committing to an offer, pricing or launch, read [founder validation](references/founder-validation.md). Pick the assumption that could stop the launch. Show the break-even case and the cheapest real demand test. Label simulated objections as hypotheses. Keep outreach in draft until sending is authorized.
+
 ## 1. Positioning before a word of copy
 
 No headline until one sentence holds:

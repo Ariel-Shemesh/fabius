@@ -1,6 +1,6 @@
 {
   "schema": "fabius-upstream/v1",
-  "generated": "2026-10-22",
+  "generated": "2026-12-23",
   "entries": [
     {
       "id": "nanoclaw-code-architect",
@@ -1055,6 +1055,193 @@
       "notice_required": false,
       "sync": "manual",
       "notes": "Studied for the change record agreed before code: intent and scope, behavior-first requirements with scenarios, the delta against current behavior, tasks bound to checks, plan review before code, advisory verification across completeness, correctness and coherence, reconciliation, then archiving that merges the delta into the specs, which are the source of truth, and keeps the change folder as history; reviewed head of 2026-10-20 after upstream release v1.14.3 (2026-10-17); mechanisms re-expressed, no CLI, templates, schemas, skills or prompt text carried."
+    },
+    {
+      "id": "security-audit-skill-praesidium",
+      "repo": "https://github.com/cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-praesidium",
+      "fabius_paths": [
+        "skills/fabius-praesidium/references/review-evidence.md"
+      ],
+      "pinned_commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Compare a changed control with a prior audit and check the evidence independently. Defensive review only."
+    },
+    {
+      "id": "modern-web-guidance-src-decor",
+      "repo": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "owner": "GoogleChrome",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-decor",
+      "fabius_paths": [
+        "skills/fabius-decor/references/interactive-media.md"
+      ],
+      "pinned_commit": "c51a67c728c91a5ae30a541af1c99cfc36ed8673",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Check web features against target browsers and verify accessible fallback. This source repository is distinct from the distributed skills."
+    },
+    {
+      "id": "skillevaluator-fabius",
+      "repo": "https://github.com/NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius",
+      "fabius_paths": [
+        "skills/fabius/references/skill-evaluation.md"
+      ],
+      "pinned_commit": "54511aaf6cc45d29ba01c19478c536e8de55355c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Separate overlap, compatibility and delivery checks from matched task evaluation. No evaluator installed."
+    },
+    {
+      "id": "freefall-cohors",
+      "repo": "https://github.com/walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "9c4912dd4ae3ff9a6736c58af90fafb826fee931",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Check platform and voice capture scope. Windows and Linux described as preview."
+    },
+    {
+      "id": "deskdive-cohors",
+      "repo": "https://github.com/lymvista/DeskDive",
+      "owner": "lymvista",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "f78582940922687d727d3e1aeb32cf0653a5b3db",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Require physical takeover and cancellation checks. MIT option recorded from LICENSE-MIT alongside LICENSE-APACHE."
+    },
+    {
+      "id": "windows-mcp-cohors",
+      "repo": "https://github.com/CursorTouch/Windows-MCP",
+      "owner": "CursorTouch",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "a189260a10759d0ae1f53aa32c06b9d0c2b097d1",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Check the actual Windows session, accessible controls and exposed operations."
+    },
+    {
+      "id": "open-skydive-cohors",
+      "repo": "https://github.com/Anil-matcha/open-skydive",
+      "owner": "Anil-matcha",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "ccca46659947037fbd21566807e83c683329b83c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Separate observation from control. The license credits Freefall. Treat the shared lineage as one line of evidence."
+    },
+    {
+      "id": "cua-cohors",
+      "repo": "https://github.com/trycua/cua",
+      "owner": "trycua",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "43285cfb613e240a9e3bc167256142edef98685b",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Distinguish local and isolated execution and verify persistence."
+    },
+    {
+      "id": "ui-tars-desktop-cohors",
+      "repo": "https://github.com/bytedance/UI-TARS-desktop",
+      "owner": "bytedance",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-cohors",
+      "fabius_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "pinned_commit": "3ac2cb8d946d78d5ff92ad17b318eaafa18c178c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Distinguish browser, remote and local desktop operators. Reacquire target after switching."
+    },
+    {
+      "id": "rattle-disciplina",
+      "repo": "https://github.com/anthropics/rattle",
+      "owner": "anthropics",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-disciplina",
+      "fabius_paths": [
+        "skills/fabius-disciplina/references/proof-scope.md"
+      ],
+      "pinned_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Unmaintained research preview. Bound proof claims to the artifact. No deployment, verifier adoption or untrusted inputs."
+    },
+    {
+      "id": "founder-skill-mercatus",
+      "repo": "https://github.com/Jakeschincariol/founder-skill",
+      "owner": "Jakeschincariol",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "fabius_layer": "fabius-mercatus",
+      "fabius_paths": [
+        "skills/fabius-mercatus/references/founder-validation.md"
+      ],
+      "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "notice_required": false,
+      "sync": "manual",
+      "notes": "Test an offer against contribution, capacity and actual customer evidence. No personas or simulated demand claims."
     }
   ]
 }

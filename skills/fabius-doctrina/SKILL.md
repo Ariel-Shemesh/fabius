@@ -16,6 +16,8 @@ metadata:
 
 *Doctrina* — the body of learning, the act of teaching something to learn. Machine **learning** is its literal subject: a model is taught from data, then it has to earn production. A model that scores well in a notebook and silently rots in production is the failure mode here — so the same Fabian stance holds, made specific to models: **scout the data and the metric, strike the smallest model that clears the bar, and prove it on a held-out reality before it serves a user.**
 
+For **model evaluation**, hold the task set, tools and skill revision fixed. For **skill evaluation**, keep the model fixed and use the router's comparison protocol. Record skipped, failed and completed attempts per arm. Once a case has guided tuning, move it to regression coverage and use a fresh holdout before claiming generalization.
+
 ## 1. Doctrina and its neighbors — one concern, sharp edges
 
 - **doctrina** owns the **model as a built artifact**: train / fine-tune it, evaluate it, serve it, operate it. The risk is a model that looks right offline and fails on live inputs.

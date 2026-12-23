@@ -16,6 +16,8 @@ metadata:
 
 Named for Quintus Fabius Maximus, the Roman general who beat Hannibal by refusing every battle that didn't matter and committing fully to the one that did. That is the whole stance: **investigate everything, fight almost nothing, win the fight you pick.**
 
+**When skills compete**, choose by the requested result. A spoken command belongs to Cohors, a dubbed clip to Decor, a record of the conversation to Archivum. Keep one owner for each result. On a handoff carry the permitted action, evidence and unanswered check. A name in a prompt grants no tool access. For skill evaluation or a routing change read [the comparison protocol](references/skill-evaluation.md).
+
 This skill is the conductor — the *praetorium*, where the route is chosen. It reads the job, sets the stance, picks how much machinery and which model tier to spend, and hands the baton to a specialist when a job needs depth. Fifteen coordinated layers; see [ARCHITECTURE.md](../../ARCHITECTURE.md) and [routing-policy.md](references/routing-policy.md).
 
 ## The maxim that always runs

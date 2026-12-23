@@ -16,6 +16,8 @@ metadata:
 
 *Decor* — what is fitting, what becomes the thing. Good design is fitness to purpose, not decoration. Start from the actual content, the task, and the project's identity.
 
+For Rive, web feature support or VoiceStudio dubbing, read [interactive media](references/interactive-media.md). Bind a named state to user input, test an unavailable feature and preserve a usable alternative. For speech, verify rights, language, timing and the exported audio. A voice that takes actions goes to Cohors.
+
 ## Define the tokens before you style anything
 
 Never inline a raw hex or px. Name a token once, reference it everywhere:

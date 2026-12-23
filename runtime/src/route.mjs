@@ -16,7 +16,8 @@ const SIG = {
     'זכור*', 'תזכור', 'זיכרון', 'היסטוריה', 'החלטנו', 'תקדים', 'ידע קודם', 'שמור להמשך', 'תעד*'],
   tools: ['fetch', 'search', 'api', 'query', 'compute', 'calculate', 'scrape', 'lookup', 'database', 'integrate', 'deploy', 'read the file', 'run the', 'install',
     'חפש*', 'בדוק*', 'קרא*', 'הרץ*', 'התקן*', 'פרוס*', 'משוך*', 'שאילת*', 'חשב*', 'סרוק*', 'מסד נתונים', 'קובץ'],
-  discipline: ['build', 'implement', 'fix', 'refactor', 'debug', 'patch', 'run tests', 'write tests', 'test the code', 'review the code',
+  maintenance: ['skillevaluator', 'skill evaluation', 'evaluate a skill', 'evaluate this skill', 'evaluate skills', 'skill maintenance', 'הערכת סקיל', 'בדיקת סקילים', 'שיפור סקילים'],
+  discipline: ['reverse engineering', 'reverse-engineer', 'reverse-skill', 'rattle proof', 'anthropics/rattle', 'rattle language', 'הנדסה לאחור', 'הנדסה הפוכה', 'build', 'implement', 'fix', 'refactor', 'debug', 'patch', 'run tests', 'write tests', 'test the code', 'review the code',
     'בנה', 'בנו', 'יישם*', 'ממש*', 'תקן*', 'רפקטור*', 'דבג*', 'כתוב בדיקות', 'הרץ בדיקות', 'בדוק את הקוד'],
   architecture: ['software architecture', 'code architecture', 'codebase architecture', 'system design', 'dependency graph', 'module boundaries',
     'ארכיטקטורת תוכנה', 'תכנון מערכת', 'גרף תלויות', 'גבולות מודולים'],
@@ -33,32 +34,44 @@ const SIG = {
 // hoping: word boundaries keep a key from firing inside a longer WORD, and longest-match-wins
 // keeps it from firing inside a longer PHRASE another layer owns.
 const DOMAIN = {
-  'fabius-decor': ['ui', 'design', 'landing page', 'hero', 'component', 'css', 'brand', 'layout', 'chart', 'graph', 'diagram', 'visuali*', 'dashboard', 'figure', 'data-ink', 'svg',
+  'fabius-decor': ['rive', 'rive.app', 'modern-web-guidance-src', 'modern web guidance', 'web platform compatibility', 'voicestudio', 'voice design', 'video dubbing', 'דיבוב וידאו', 'אנימציה אינטראקטיבית',
+    'ui', 'design', 'landing page', 'hero', 'component', 'css', 'brand', 'layout', 'chart', 'graph', 'diagram', 'visuali*', 'dashboard', 'figure', 'data-ink', 'svg',
     'עיצוב', 'עצב*', 'ממשק', 'דף נחיתה', 'רכיב', 'מותג', 'פריסה', 'תרשים', 'גרף', 'דשבורד', 'ויזואל*'],
-  'fabius-cohors': ['build an agent', 'agent system', 'agent architecture', 'agent workflow', 'agent orchestration', 'orchestrate agents', 'subagent', 'swarm', 'multi-agent',
+  'fabius-cohors': ['desktop agent', 'computer use agent', 'computer-use agent', 'screen agent', 'voice agent', 'screen-acting agent', 'freefall voice', 'walidboulanouar/freefall', 'deskdive', 'windows-mcp', 'open-skydive', 'open skydive', 'trycua/cua', 'cua driver', 'ui-tars-desktop', 'ui-tars', 'סוכן קולי', 'שליטה במחשב', 'סוכן שולחני',
+    'build an agent', 'agent system', 'agent architecture', 'agent workflow', 'agent orchestration', 'orchestrate agents', 'subagent', 'swarm', 'multi-agent',
     'בנה סוכן', 'מערכת סוכנים', 'ארכיטקטורת סוכנים', 'זרימת סוכנים', 'תת סוכן', 'תתי סוכנים', 'נחיל סוכנים', 'תזמור סוכנים'],
-  'fabius-archivum': ['knowledge base', 'wiki', 'memory', 'מאגר ידע', 'ויקי', 'לוויקי', 'זיכרון'],
-  'fabius-mercatus': ['copy', 'positioning', 'launch', 'campaign', 'funnel', 'market*', 'headline', 'go-to-market', 'seo', 'advertising', 'landing copy',
+  'fabius-archivum': ['obsidian', 'project record', 'אובסידיאן', 'באובסידיאן', 'אובסידאין', 'באובסידאין',
+    'knowledge base', 'wiki', 'memory', 'מאגר ידע', 'ויקי', 'לוויקי', 'זיכרון'],
+  'fabius-mercatus': ['founder-skill', 'founder validation', 'validate a startup', 'startup validation', 'unit economics', 'בדיקת כדאיות למיזם', 'בדיקת רעיון עסקי',
+    'copy', 'positioning', 'launch', 'campaign', 'funnel', 'market*', 'headline', 'go-to-market', 'seo', 'advertising', 'landing copy',
     'קופי', 'מיצוב', 'השקה', 'קמפיין', 'משפך', 'שיווק', 'כותרת שיווקית', 'פרסום'],
-  'fabius-praesidium': ['secure*', 'security', 'threat', 'vuln*', 'security audit', 'harden*', 'owasp', 'stride', 'xss', 'injection', 'pentest', 'recon', 'attack surface', 'security headers', 'tls', 'certificate', 'dmarc', 'spf', 'dnssec', 'signature verification',
+  'fabius-praesidium': ['security-audit-skill', 'defensive review', 'סקירת אבטחה',
+    'secure*', 'security', 'threat', 'vuln*', 'security audit', 'harden*', 'owasp', 'stride', 'xss', 'injection', 'pentest', 'recon', 'attack surface', 'security headers', 'tls', 'certificate', 'dmarc', 'spf', 'dnssec', 'signature verification',
     'אבטחה', 'האבטחה', 'אבטח*', 'איום', 'חולשה', 'ביקורת אבטחה', 'הקשח*', 'בדיקת חדירות', 'שטח תקיפה', 'כותרות אבטחה', 'תעודה', 'אימות חתימה'],
-  'fabius-ludus': ['game', 'gameplay', 'playable', 'sprite', 'level design', 'platformer', 'משחק', 'משחקיות', 'ספרייט', 'עיצוב שלב'],
-  'fabius-catena': ['smart contract', 'on-chain', 'onchain', 'crypto wallet', 'solidity', 'solana', 'evm', 'token mint', 'blockchain transaction', 'transaction signing', 'blockchain seal', 'provenance anchor', 'blockchain', 'foundry', 'eip-712',
+  'fabius-ludus': ['game design', 'game loop', 'לולאת משחק',
+    'game', 'gameplay', 'playable', 'sprite', 'level design', 'platformer', 'משחק', 'משחקיות', 'ספרייט', 'עיצוב שלב'],
+  'fabius-catena': ['release provenance', 'signed release', 'release signature', 'חתימת גרסה',
+    'smart contract', 'on-chain', 'onchain', 'crypto wallet', 'solidity', 'solana', 'evm', 'token mint', 'blockchain transaction', 'transaction signing', 'blockchain seal', 'provenance anchor', 'blockchain', 'foundry', 'eip-712',
     'חוזה חכם', 'בלוקציין', 'בלוקצ׳יין', 'ארנק קריפטו', 'עסקה בשרשרת', 'חתימת עסקה', 'הטבעת טוקן'],
-  'fabius-machina': ['automate*', 'automation', 'webhook workflow', 'n8n', 'zapier', 'make.com', 'cron', 'workflow integration', 'no-code', 'low-code',
+  'fabius-machina': ['awesome-selfhosted', 'self-hosting', 'self-hosted service', 'אירוח עצמי',
+    'automate*', 'automation', 'webhook workflow', 'n8n', 'zapier', 'make.com', 'cron', 'workflow integration', 'no-code', 'low-code',
     'אוטומציה', 'הפוך לאוטומטי', 'זרימת webhook', 'וובהוק לאוטומציה', 'ללא קוד'],
-  'fabius-scientia': ['biology', 'genom*', 'rna-seq', 'protein', 'molecule', 'chemistry', 'clinical trial', 'omics', 'scientific hypothesis', 'gene', 'genetic variant', 'scientific experiment', 'experimental design', 'bioinformatic*', 'cheminformatic*',
+  'fabius-scientia': ['research hypothesis', 'השערת מחקר',
+    'biology', 'genom*', 'rna-seq', 'protein', 'molecule', 'chemistry', 'clinical trial', 'omics', 'scientific hypothesis', 'gene', 'genetic variant', 'scientific experiment', 'experimental design', 'bioinformatic*', 'cheminformatic*',
     'ביולוגיה', 'גנומ*', 'חלבון', 'מולקולה', 'כימיה', 'ניסוי קליני', 'אומיקס', 'השערה מדעית', 'גן', 'וריאנט גנטי', 'ניסוי מדעי', 'ביואינפורמט*'],
-  'fabius-doctrina': ['train a model', 'train the model', 'train a classifier', 'model training', 'fine-tune', 'finetune', 'serve a model', 'model inference', 'vllm', 'mlflow', 'mlops', 'eval harness', 'model registry', 'quantiz*', 'fine tune', 'experiment track*', 'inference endpoint', 'gpu serving',
+  'fabius-doctrina': ['model evaluation', 'evaluate a model', 'הערכת מודל',
+    'train a model', 'train the model', 'train a classifier', 'model training', 'fine-tune', 'finetune', 'serve a model', 'model inference', 'vllm', 'mlflow', 'mlops', 'eval harness', 'model registry', 'quantiz*', 'fine tune', 'experiment track*', 'inference endpoint', 'gpu serving',
     'אמן מודל', 'אימון מודל', 'כוונון מודל', 'שרת מודל', 'הסקת מודל', 'רישום מודלים', 'קוונטיז*'],
-  'fabius-fortuna': ['stock', 'equity', 'ticker', 'stock market', 'the market', 'index fund', 'backtest', 'investment portfolio', 'portfolio risk', 'valuation', 'dcf', 'economic indicator', 'gdp', 'cpi', 'interest rate', 'volatility', 'sharpe', 'trading strateg*', 'investment', 'is this a buy',
+  'fabius-fortuna': ['drawdown', 'בדיקה היסטורית של תיק',
+    'stock', 'equity', 'ticker', 'stock market', 'the market', 'index fund', 'backtest', 'investment portfolio', 'portfolio risk', 'valuation', 'dcf', 'economic indicator', 'gdp', 'cpi', 'interest rate', 'volatility', 'sharpe', 'trading strateg*', 'investment', 'is this a buy',
     'מניה', 'מניות', 'שוק ההון', 'קרן מחקה', 'בדיקה לאחור', 'תיק השקעות', 'תיק ההשקעות', 'סיכון בתיק', 'הערכת שווי', 'אינדיקטור כלכלי', 'ריבית', 'תנודתיות', 'אסטרטגיית מסחר', 'השקעה'],
-  'fabius-concilium': ['model council', 'council of models', 'several models', 'panel of models', 'ask multiple models', 'ask three models', 'compare model answers', 'multiple providers',
+  'fabius-concilium': ['cross-model review', 'ביקורת בין מודלים',
+    'model council', 'council of models', 'several models', 'panel of models', 'ask multiple models', 'ask three models', 'compare model answers', 'multiple providers',
     'מועצת מודלים', 'כמה מודלים', 'מספר מודלים', 'שאל כמה מודלים', 'השווה תשובות של מודלים', 'כמה ספקי מודל'],
 };
 
 // Domains whose stakes — money, irreversibility, security — warrant the strong tier.
-const DOMAIN_STRONG = ['fabius-catena', 'fabius-praesidium', 'fabius-fortuna'];
+export const DOMAIN_STRONG = ['fabius-praesidium', 'fabius-catena', 'fabius-fortuna'];
 
 // Full words are bounded on BOTH sides, in every script. A trailing `*` marks the handful
 // of intentional stems. The old left-only matcher made `contract`, `train`, `experiment`
@@ -108,6 +121,7 @@ export function route(task, opts = {}) {
   const text = String(task || '');
   const words = text.split(/\s+/).filter(Boolean).length;
   const mem = countHits(text, SIG.memory), tool = countHits(text, SIG.tools), plan = countHits(text, SIG.planning);
+  const maintenance = countHits(text, SIG.maintenance);
   const discipline = countHits(text, SIG.discipline);
   const architecture = hitSpans(text, SIG.architecture);
   const longText = words > 60;
@@ -116,8 +130,10 @@ export function route(task, opts = {}) {
   // Recall is authority-bearing context even when it is labelled suspect. Ordinary
   // work therefore starts off; an explicit memory signal enables normal recall, while
   // fresh-eyes routes override even that request and stay off.
-  const recall = freshEyes ? 'off' : (mem.n > 0 ? 'normal' : 'off');
-  const recallReason = freshEyes ? 'fresh-eyes' : (mem.n > 0 ? 'explicit-signal' : 'no-signal');
+  // Use the owner's vocabulary for defensive work too, including Hebrew stems.
+  const suppressRecall = freshEyes || countHits(text, DOMAIN['fabius-praesidium']).n > 0;
+  const recall = suppressRecall ? 'off' : (mem.n > 0 ? 'normal' : 'off');
+  const recallReason = suppressRecall ? 'fresh-eyes' : (mem.n > 0 ? 'explicit-signal' : 'no-signal');
   const axes = { memory: mem.n > 0 && recall !== 'off', tools: tool.n > 0 || discipline.n > 0, planning: plan.n > 0 || architecture.length > 0 || longText };
 
   // Longest-match-wins, judged POSITIONALLY. A word boundary cannot stop a key firing inside a
@@ -139,6 +155,7 @@ export function route(task, opts = {}) {
   axes.domain = domains.length > 0;
 
   const layers = ['fabius-parcus'];
+  if (maintenance.n) layers.push('fabius');
   if (axes.memory) layers.push('fabius-archivum');
   // Tool use chooses machinery; it does not make the task agent-engineering. Cohors
   // owns explicit agent/subagent/swarm design, while Disciplina owns build/fix/test
@@ -200,7 +217,7 @@ export function route(task, opts = {}) {
     available, fireable: !!resolved,
     rationale: {
       classify: `Memory=${axes.memory} · Tools=${axes.tools} · Planning=${axes.planning} · Domain=${axes.domain} · Recall=${recall}(${recallReason})` +
-        ` (mem:${mem.n} tool:${tool.n} plan:${plan.n} process:${discipline.n}${architecture.length ? ' +architecture' : ''}${longText ? ' +long' : ''}${domains.length ? ' → ' + domains.map((d) => d.replace('fabius-', '')).join(', ') : ''})`,
+        ` (mem:${mem.n} tool:${tool.n} plan:${plan.n} process:${discipline.n} maintenance:${maintenance.n}${architecture.length ? ' +architecture' : ''}${longText ? ' +long' : ''}${domains.length ? ' → ' + domains.map((d) => d.replace('fabius-', '')).join(', ') : ''})`,
       ladder: `R2 → smallest sufficient rung: ${rung} (stopped before ${LADDER[Math.min(rungIndex + 1, LADDER.length - 1)]})`,
       tier: `R11 → ${tier}: ${tierWhy}`,
       select: resolved

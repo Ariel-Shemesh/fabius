@@ -16,6 +16,8 @@ metadata:
 
 *Ludus* — the game, and the school where you drill it. A game lives or dies on one thing: the second-to-second loop. Art, menus, story, and meta are paint on top of a loop that's either fun or isn't. Same Fabian stance: **scout wide on what the game could be, strike narrow on the one loop that's fun with grey boxes.** `fabius-parcus` owns YAGNI; this layer owns what makes play feel good.
 
+**Test the loop under interruption.** Record a short input sequence with a fixed seed where available. Pause mid-action, resume and replay at another frame rate. Check reward count and final state. Let game state drive any Rive animation through Decor. A skipped animation or reduced motion must never change scoring or unlock an action twice.
+
 ## 1. Find the core loop first
 
 Name the ~10-second cycle in one line: **act → feedback → reward → again.** *(Move → land hit → number pops + enemy dies → do it again.)* Build *only* that, with grey boxes and placeholder sound, and pass one observable gate, not a feeling: **a tester who did not build it restarts the grey-box loop unprompted at least three times in one sitting — record the count.** No art, no menu, no progression, no content until the loop is fun unpainted. A beautiful game on a dead loop is a dead game (`fabius-parcus`: the content doesn't need to exist until the loop holds).

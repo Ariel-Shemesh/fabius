@@ -16,6 +16,8 @@ metadata:
 
 *Fortuna* — fortune, the turn of the market. A market looks like luck because most of what moves it is noise; the discipline is to separate the little signal from the great noise, **size the risk before the return**, and never mistake a backtest for a promise. Same Fabian stance, made specific to money: **scout the whole market wide, strike the one bounded position you can defend, and prove the edge before you trust it.**
 
+**Reconstruct the as-of view** before accepting a backtest. For each signal separate the period measured, first public availability and earliest executable price. If only revised figures survive, label the result retrospective and bound the uncertainty. Compare against the same dates and costs and retain failed periods.
+
 ## 1. Fortuna and its neighbors — one concern, sharp edges
 
 - **fortuna** owns the **financial/market analysis itself**: read an equity, a market, an economy; model a value; test a strategy; bound a risk. The failure mode is a confident story that loses money.

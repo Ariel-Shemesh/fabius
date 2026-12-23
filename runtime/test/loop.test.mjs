@@ -326,4 +326,34 @@ test('the oracle child strips connection credentials but preserves a public URL'
   }
 });
 
+test('a desktop request carries its stop rule but grants no operator or network tool', async t => {
+  const jail = mkdtempSync(join(tmpdir(), 'fabius-screen-'));
+  t.after(() => rmSync(jail, { recursive: true, force: true }));
+  const llm = scripted([JSON.stringify({ tool: 'deliver', input: ART }), verdictOf(90)]);
+  const result = await run('Use Windows-MCP to check the saved draft', {
+    cfg: CFG, jail, callLLM: llm, sealedOnly: true, offline: true, act: false, remember: false,
+  });
+  const prompt = llm.seen[0].last;
+  assert.match(prompt, /<<<CONTRACT fabius-cohors>>>/);
+  assert.match(prompt, /Stop queued input on physical takeover/);
+  assert.match(prompt, /Without a verified operator, deliver a walkthrough only/);
+  assert.doesNotMatch(prompt.split('\nTools:\n').at(-1), /(?:windows-mcp|browser|shell|write|fetch):/i);
+  const menu = prompt.split('\nTools:\n');
+  assert.equal(menu.length, 2);
+  assert.match(menu[1], /deliver: finish/);
+  assert.deepEqual(result.changed, []);
+  assert.deepEqual(result.commands, []);
+  assert.deepEqual(result.transcript.find(e => e.kind === 'contracts').included, ['fabius-parcus','fabius-cohors']);
+});
+
+test('unconfigured providers never dispatch even for an explicit named capability', async () => {
+  const llm = scripted([]);
+  const result = await run('VoiceStudio dubbing', {
+    cfg: { ...CFG, keys: {} }, jail: home, callLLM: llm, offline: true, remember: false,
+  });
+  assert.match(result.error, /no provider is keyed/);
+  assert.equal(llm.calls(), 0);
+  assert.deepEqual(result.route.domains, ['fabius-decor']);
+});
+
 test.after(() => rmSync(home, { recursive: true, force: true }));

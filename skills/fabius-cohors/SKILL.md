@@ -16,6 +16,8 @@ metadata:
 
 *Cohors* — the cohort, the tactical unit of a Roman legion. Most "agent" requests need ONE good cohort member, not a legion: reach for multi-agent only when the work genuinely splits. The lean question (`fabius-parcus`) comes first — *does the second agent need to exist?*
 
+For a voice or desktop agent, read [desktop control](references/desktop-control.md). Choose a single operator for each action. Stop queued input on physical takeover, discard stale targets and reconcile any pending effect before resuming. Without a verified operator, deliver a walkthrough only. Scope each shared-channel agent to an admitted principal, project and token before model access.
+
 ## The definition — every agent needs these four
 
 This schema illustrates the information to specify, not a universal configuration format.
