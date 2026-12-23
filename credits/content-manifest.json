@@ -1,8 +1,8 @@
 {
   "schema": "fabius-local-content/v1",
-  "snapshot_date": "2026-10-22",
-  "source_head": "490a9244dcb743f1d9aa2304a509335dfbd00692",
-  "registry_sha256": "42cb10381067db9100a279f670e20652a0e17eebd537096aaea9e9071b1b20aa",
+  "snapshot_date": "2026-12-23",
+  "source_head": "8628103d2cb488297c5604607f8e3d16446880ea",
+  "registry_sha256": "fa2c4c1f8dceab6619cd93164c85e5443e458e86f5c54456e1726b50188441b1",
   "meaning": "Local inventory at snapshot_date, not upstream originality, import date, or proof of an upstream revision. Null historical pins remain unknown. Symlink hashes cover their literal target bytes, not dereferenced contents.",
   "tree_hash_method": "SHA-256 of UTF-8 canonical JSON (sorted keys, compact separators, one trailing LF) of path-sorted file records.",
   "entries": [
@@ -339,6 +339,50 @@
       "local_tree_sha256": "4673bd3ac8261557d8ebac97d95f8fb9b9138da529bf2e5277751a1016261bc9"
     },
     {
+      "id": "cua-cohors",
+      "repo": "https://github.com/trycua/cua",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "43285cfb613e240a9e3bc167256142edef98685b",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
+    },
+    {
+      "id": "deskdive-cohors",
+      "repo": "https://github.com/lymvista/DeskDive",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "f78582940922687d727d3e1aeb32cf0653a5b3db",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
+    },
+    {
       "id": "flue-cohors",
       "repo": "https://github.com/withastro/flue",
       "license": "Apache-2.0",
@@ -359,6 +403,50 @@
         }
       ],
       "local_tree_sha256": "843fe7765a198d8a64c1996a448d245784186e9ee675a04a3e7b01d8c78565e7"
+    },
+    {
+      "id": "founder-skill-mercatus",
+      "repo": "https://github.com/Jakeschincariol/founder-skill",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-mercatus/references/founder-validation.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-mercatus/references/founder-validation.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 1758,
+          "sha256": "fa84e477c4266e8b4ebb7b4abeb62c7ac23b5a770fdfbfe519c2822228faea38"
+        }
+      ],
+      "local_tree_sha256": "afc7e9ff95a098c37f71efdd63d645f78a42b792a7e48a5ce456ad5fefa67022"
+    },
+    {
+      "id": "freefall-cohors",
+      "repo": "https://github.com/walidboulanouar/freefall",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "9c4912dd4ae3ff9a6736c58af90fafb826fee931",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
     },
     {
       "id": "game-studios-ludus",
@@ -491,6 +579,28 @@
         }
       ],
       "local_tree_sha256": "7398b1a0f8efc705721bb714c1327e142db400c8ca928619cdc2ea0f5e5b79db"
+    },
+    {
+      "id": "modern-web-guidance-src-decor",
+      "repo": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "pinned_commit": "c51a67c728c91a5ae30a541af1c99cfc36ed8673",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-decor/references/interactive-media.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-decor/references/interactive-media.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 2448,
+          "sha256": "fb265f9bef4fc8eec7898c3bcda80e5fff108b3183a82a84b1834e1787f68d00"
+        }
+      ],
+      "local_tree_sha256": "18a584e92344997c36c2deb408869c22f4442e1963613415679efca027b3340b"
     },
     {
       "id": "n8n-skills-machina",
@@ -1121,6 +1231,28 @@
       "local_tree_sha256": "6a141c15fece246e1e189e79416e606937dab971bfb18dfa1480a7f58adc6a23"
     },
     {
+      "id": "open-skydive-cohors",
+      "repo": "https://github.com/Anil-matcha/open-skydive",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "ccca46659947037fbd21566807e83c683329b83c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
+    },
+    {
       "id": "openspec-disciplina",
       "repo": "https://github.com/Fission-AI/OpenSpec",
       "license": "MIT",
@@ -1141,6 +1273,28 @@
         }
       ],
       "local_tree_sha256": "a7353d83974aac0e5e2d538d4bf6c8774107b565135b96aae1c37a2cc7125935"
+    },
+    {
+      "id": "rattle-disciplina",
+      "repo": "https://github.com/anthropics/rattle",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "pinned_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-disciplina/references/proof-scope.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-disciplina/references/proof-scope.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 1497,
+          "sha256": "dd54c8978d7ce1515c19f30cef1bd8b811bfdbbabdde21f0639299ba5b56d7cd"
+        }
+      ],
+      "local_tree_sha256": "b2fedf824234d54334da9e2772b834e47a338dcca6accbaa3e4a265c725d0b0d"
     },
     {
       "id": "rea-disciplina",
@@ -1185,6 +1339,50 @@
         }
       ],
       "local_tree_sha256": "01bd243c2ae14055b05ee4801b844fc79372eb10a14f7d9242e3ce8e4a961af7"
+    },
+    {
+      "id": "security-audit-skill-praesidium",
+      "repo": "https://github.com/cloudflare/security-audit-skill",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-praesidium/references/review-evidence.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-praesidium/references/review-evidence.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 1562,
+          "sha256": "0b9828fea6ded51714434be036fa328b82ab9df0baa4ccddf4a8d29e1b5a7a3a"
+        }
+      ],
+      "local_tree_sha256": "07c1cef280787c1b86a01fdd95ab07de288f39c291518de2f92e28c6ca4ceaf0"
+    },
+    {
+      "id": "skillevaluator-fabius",
+      "repo": "https://github.com/NVIDIA/SkillEvaluator",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "pinned_commit": "54511aaf6cc45d29ba01c19478c536e8de55355c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius/references/skill-evaluation.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius/references/skill-evaluation.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 1905,
+          "sha256": "af3ff6f5c89ba063a92a7c6c7231ea5c0dd4f098b177241f238b025f7485a2f2"
+        }
+      ],
+      "local_tree_sha256": "f53eeeff2189fe9141134214280aeefd19c0028aad45e24816d4497da46d04ab"
     },
     {
       "id": "solana-dev-skill-catena",
@@ -1483,6 +1681,50 @@
         }
       ],
       "local_tree_sha256": "fab07f6e535cb0451e1d640a983650f4ca83c53089569887c918298efc61e9dd"
+    },
+    {
+      "id": "ui-tars-desktop-cohors",
+      "repo": "https://github.com/bytedance/UI-TARS-desktop",
+      "license": "Apache-2.0",
+      "consumed_as": "informed-by",
+      "pinned_commit": "3ac2cb8d946d78d5ff92ad17b318eaafa18c178c",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
+    },
+    {
+      "id": "windows-mcp-cohors",
+      "repo": "https://github.com/CursorTouch/Windows-MCP",
+      "license": "MIT",
+      "consumed_as": "informed-by",
+      "pinned_commit": "a189260a10759d0ae1f53aa32c06b9d0c2b097d1",
+      "pinned_version": null,
+      "pinned_at": "2026-12-23",
+      "local_paths": [
+        "skills/fabius-cohors/references/desktop-control.md"
+      ],
+      "files": [
+        {
+          "path": "skills/fabius-cohors/references/desktop-control.md",
+          "kind": "file",
+          "mode": "0644",
+          "size": 3432,
+          "sha256": "35927c8283bd19c5a12331f4888709b265559c3b0c6204b55cdedd4145eb26ec"
+        }
+      ],
+      "local_tree_sha256": "98d3f47296b82b47f7c5aa1fe7f64a06f564d8ebc348a9f820e46b5c8a3ba874"
     }
   ]
 }
