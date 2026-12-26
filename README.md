@@ -1,26 +1,22 @@
-<div align="center">
-<img src="assets/fabius-contour.webp" alt="Fabius" width="100%" />
-</div>
+![Fabius routes a task through a shared core to specialist skills](.github/assets/cover.jpg)
 
 # Fabius
 
 **Scout wide. Strike narrow.**
 
-Fabius is a model-agnostic working method for AI agents, created by **[Ariel Shemesh](https://github.com/Ariel-Shemesh)**. It coordinates fifteen skills so that research, engineering, design, memory and verification have clear responsibilities within the same task.
+Fabius routes work to the right AI agent skills and defines how to check the result. [Ariel Shemesh](https://github.com/Ariel-Shemesh) built it as a set of fifteen skills that an agent application can load together.
 
-Your agent application loads the instructions, supplies the tools and enforces permissions. Fabius provides the working contracts; it does not replace the host or guarantee identical behavior across models.
-
-[Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Examples](examples/README.md) · [Website](https://fabius-landing.vercel.app)
+[Install in your agent app](#install-in-your-agent-app) · [Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Examples](examples/README.md) · [Website](https://fabius-landing.vercel.app)
 
 ## What it does
 
-- Routes a task to the relevant specialist contracts.
-- Gives each concern a defined owner instead of duplicating instructions.
-- Uses project records and source evidence when available.
-- Keeps implementation focused on the requested outcome.
-- Requires verification and explicit reporting of missing capabilities.
+Consider a request to fix a signup form. The agent may need to recover the project’s design decisions, simplify a label and reproduce a mobile layout bug. Fabius separates those responsibilities and asks the agent to check the result against the original request.
 
-A small task should remain small. A broader task can combine several specialists without giving every specialist the same job.
+1. **Route the task.** Identify the relevant project context, tools, planning and subject expertise.
+2. **Apply the right instructions.** Bring in the specialists needed for the job. A wording fix can stay with one specialist.
+3. **Show the evidence.** Report what passed, what failed and what the agent could not verify.
+
+The host application supplies the model, tools and permissions. Discovery and behavior vary across hosts, so check which skills loaded in your session.
 
 ## Fifteen skills, coordinated
 
@@ -44,7 +40,14 @@ The **router** selects responsibilities and execution depth. **Parcus**, the lea
 
 <img src="assets/readme/fabius-system.svg" alt="The Fabius router coordinates thirteen specialists above the lean core." width="100%" />
 
-Contracts and their references live in [skills/](skills/). Automatic discovery and activation vary by application; inspect what loaded rather than assuming every specialist ran.
+## How the project is built
+
+| Component | Implementation |
+| --- | --- |
+| [Skills](skills/) | Markdown instructions and references for the router, shared core and specialists |
+| [Plugin manifest](.claude-plugin/plugin.json) | JSON metadata and paths for skill discovery |
+| [Optional runner](runtime/README.md) | JavaScript ES modules on Node.js 22+, with no npm runtime dependencies |
+| [Checks](CHECKS.md) and [packaging](scripts/distribution.py) | Bash coordinates verification, Node.js runs structural and runtime checks, and Python builds and inspects distribution archives |
 
 ## Install in your agent app
 
@@ -95,27 +98,27 @@ clarify the message, fix the mobile form and verify it in a browser.
 Explain which specialists the task needs before editing.
 ```
 
-Mercatus can own the message, Decor the interface and Disciplina the implementation checks. Archivum can supply project context when an authorized record exists. The final result should distinguish completed checks from checks the host could not perform.
+For this request, Mercatus can review the wording, Decor can refine the interface and Disciplina can check the implementation. Archivum can recover project context from an authorized record. If the host lacks browser access, the agent should flag the missing mobile check.
 
-[Prepared examples](examples/README.md) include inputs, outputs and verification steps; they are demonstrations, not comparative benchmark results.
+[Prepared examples](examples/README.md) show inputs, outputs and verification steps. They illustrate the method without measuring model performance.
 
 ## Optional local runner
 
-The repository also contains a Node.js runner:
+Standalone use requires separate permission under [LICENSE](LICENSE). With that permission, use Node.js 22 or newer from a complete checkout.
 
 ```sh
 node runtime/fabius.mjs help
 node runtime/fabius.mjs doctor
 ```
 
-Use Node.js 22 or newer and follow [runtime/README.md](runtime/README.md) for provider configuration and commands. The runner can use local tools and external providers; it is not an operating-system sandbox. A successful doctor check is not cryptographic provenance verification.
+See [runtime/README.md](runtime/README.md) for provider settings and commands. The runner uses local tools and can send requests to external providers. It provides no operating-system sandbox. The doctor command checks configuration. Follow [PROVENANCE.md](PROVENANCE.md) to verify signed release content.
 
 ## Evidence and maintenance
 
-[CHECKS.md](CHECKS.md) explains verification. [CLAIMS.md](CLAIMS.md) separates supported claims from broader ambitions. [PROVENANCE.md](PROVENANCE.md) describes the signed content boundary and its verification procedure. Research and paper artifacts are indexed in [RESEARCH.md](RESEARCH.md) and [paper/README.md](paper/README.md).
+Run the offline checks from a full checkout with `bash scripts/verify-all.sh --mode=dev`. [CHECKS.md](CHECKS.md) describes the checks, [CLAIMS.md](CLAIMS.md) documents the scope of supported claims, and [RESEARCH.md](RESEARCH.md) and the [paper index](paper/README.md) collect the research materials.
 
 For changes and issue reports, follow [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md) and [SECURITY.md](SECURITY.md).
 
 ## License
 
-Fabius is publicly readable proprietary work. [LICENSE](LICENSE) provides a narrow personal, non-commercial agent-plugin installation grant; other reuse, modification, distribution or commercial/client use requires the applicable written permission. Third-party material retains its own terms and attribution.
+Fabius is publicly readable proprietary work. [LICENSE](LICENSE) provides a narrow personal, non-commercial agent-plugin installation grant. Other reuse, modification, distribution or commercial/client use requires the applicable written permission. Third-party material retains its own terms and attribution.
