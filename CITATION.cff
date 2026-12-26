@@ -11,13 +11,12 @@ abstract: >-
   in twenty-six argument blocks: twenty-two mathematical arguments under
   stated assumptions and four qualitative operational heuristics.
   A coherence analysis describes composition and precedence in that
-  formalized model; it does not guarantee compliance or correctness of
-  an executing agent. Evaluation retains one dated benchmark in four
-  panels, including blind model-judged quality, historical execution-score
-  records and model-graded factual checks, aggregate cross-family demos,
-  and the hundred-task FBS suite. Gains, regressions and missing historical
-  artifacts are stated explicitly. Current maintenance checks establish
-  the tested behavior and release integrity, not a new benchmark gain.
+  formalized model. Actual behavior depends on the host, model, tools
+  and permissions. Four demonstrations illustrate mathematical
+  visualization, agent coordination, project memory and readable code.
+  Offline checks cover skill discovery, runtime behavior, packaging and
+  release provenance. The demonstrations illustrate workflows without
+  measuring comparative model performance.
 version: 3.7.0
 repository-code: "https://github.com/Ariel-Shemesh/fabius"
 url: "https://fabius-landing.vercel.app"

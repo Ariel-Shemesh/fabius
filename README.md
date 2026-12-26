@@ -1,12 +1,12 @@
-![Fabius routes a task through a shared core to specialist skills](.github/assets/cover.jpg)
+![Fabius — an amber beetle takes flight over a branching network of veins in a leaf](.github/assets/cover.jpg)
 
 # Fabius
 
 **Scout wide. Strike narrow.**
 
-Fabius routes work to the right AI agent skills and defines how to check the result. [Ariel Shemesh](https://github.com/Ariel-Shemesh) built it as a set of fifteen skills that an agent application can load together.
+Give an agent a task. Fabius helps it choose the right skills, bring in relevant project context and check the result. [Ariel Shemesh](https://github.com/Ariel-Shemesh) built Fabius around **one router, one shared core and 13 specialists**.
 
-[Install in your agent app](#install-in-your-agent-app) · [Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Examples](examples/README.md) · [Website](https://fabius-landing.vercel.app)
+[Install in your agent app](#install-in-your-agent-app) · [Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Examples](examples/README.md) · [Interactive skill map](https://fabius-landing.vercel.app)
 
 ## What it does
 
